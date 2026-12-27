@@ -1,24 +1,20 @@
-import logo from './logo.svg';
-import './App.css';
+import { Ballon } from "./components/Ballon";
+import { Bomba } from "./components/Bomba";
+import { CrazyFrog } from "./components/CrazyFrog";
+import { SecretCode } from "./components/SecretCode";
+import { SlotMachina } from "./components/SlotMachina";
+import { ThemeChanger } from "./components/ThemeChanger";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <ThemeChanger />
+      <SlotMachina/>
+      <Ballon/>
+      <CrazyFrog/>
+      <SecretCode/>
+      <Bomba/>
+    </>
   );
 }
 
